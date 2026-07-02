@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tempe-arizona.appdevelopmentagency.org/sitemap.xml
